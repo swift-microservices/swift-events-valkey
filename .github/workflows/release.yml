@@ -13,4 +13,4 @@ jobs:
     permissions:
       contents: write
       pull-requests: read
-    uses: swift-microservices/ci/.github/workflows/release.yml@cbf337bd0589d1dd72a12039eba45959b105d15c  # 1.0.0
+    uses: swift-microservices/ci/.github/workflows/release.yml@f7b645aee1e52546bccba2ac7ff3f7381d07b0ef  # 1.8.0
