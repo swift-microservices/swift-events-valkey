@@ -1,0 +1,16 @@
+name: Release
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    name: Release
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+      pull-requests: read
+    uses: swift-microservices/ci/.github/workflows/release.yml@cbf337bd0589d1dd72a12039eba45959b105d15c  # 1.0.0
