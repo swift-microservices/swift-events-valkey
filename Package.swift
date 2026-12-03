@@ -31,10 +31,7 @@ let package = Package(
         )
     ],
     dependencies: [
-        // FIXME: swift-events has no tag yet. Replace with
-        // .package(url: "https://github.com/swift-microservices/swift-events.git", from: "1.0.0")
-        // once it is released: consumers pin by tag, never by branch.
-        .package(url: "https://github.com/swift-microservices/swift-events.git", branch: "main"),
+        .package(url: "https://github.com/swift-microservices/swift-events.git", from: "0.1.0"),
         .package(url: "https://github.com/apple/swift-log.git", from: "1.15.0"),
         .package(url: "https://github.com/swift-server/swift-service-lifecycle.git", from: "2.13.0"),
         .package(url: "https://github.com/valkey-io/valkey-swift.git", from: "1.6.0"),

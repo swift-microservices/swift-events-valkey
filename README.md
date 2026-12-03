@@ -86,7 +86,7 @@ Add the package, and the libraries your composition root uses alongside it, to y
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/swift-microservices/swift-events-valkey.git", from: "1.0.0"),
+    .package(url: "https://github.com/swift-microservices/swift-events-valkey.git", from: "0.1.0"),
     .package(url: "https://github.com/valkey-io/valkey-swift.git", from: "1.6.0"),
     .package(url: "https://github.com/apple/swift-log.git", from: "1.15.0"),
 ],
