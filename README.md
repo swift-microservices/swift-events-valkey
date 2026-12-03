@@ -206,7 +206,7 @@ Things to know before relying on it:
 
 ## 🧰 Release Info
 
-- Versioning: [Semantic Versioning](https://semver.org). Not released yet: the public API may
+- Versioning: [Semantic Versioning](https://semver.org). Released as 0.x: the public API may
   change until 1.0.0, and CI's API breakage check turns on from that release.
 - Release notes: [GitHub Releases](https://github.com/swift-microservices/swift-events-valkey/releases)
 - Dependencies: valkey-swift 1.6, swift-events, swift-service-lifecycle 2.13, swift-log 1.15.
